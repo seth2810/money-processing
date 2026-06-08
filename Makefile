@@ -10,6 +10,7 @@ lint:
 build:
 	go build -v -o $(BIN) ./cmd/serve
 
+# test
 start: prepare build
 	$(BIN)
 
